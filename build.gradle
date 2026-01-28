@@ -19,6 +19,9 @@ apply plugin: 'idea'
 
 repositories {
     mavenCentral()
+    flatDir {
+        dirs 'fluid'
+    }
 }
 
 jar {
