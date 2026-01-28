@@ -4,6 +4,9 @@
 build/
 polylocal/
 
+# Gradle
+.gradle/
+
 # Dependencies
 deps/
 
